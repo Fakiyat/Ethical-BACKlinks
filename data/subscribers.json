@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1757621980659",
+    "email": "test@example.com",
+    "name": "Test User",
+    "subscribedAt": "2025-09-11T20:19:40.659Z",
+    "unsubscribeToken": "f61e431145c5daac44348e240bee123825fa4c147cf8393bb02e0f081ced0601",
+    "active": false,
+    "unsubscribedAt": "2025-09-11T20:21:14.935Z"
+  },
+  {
+    "id": "1757622105484",
+    "email": "active@example.com",
+    "name": "Active User",
+    "subscribedAt": "2025-09-11T20:21:45.484Z",
+    "unsubscribeToken": "c83004d7b17a4520a26d289c34b0ef774a306ba29ae29decb403904f96fec122",
+    "active": true
+  },
+  {
+    "id": "1759394526159",
+    "email": "gdyuiopo@gmail.com",
+    "name": "ertyui",
+    "subscribedAt": "2025-10-02T08:42:06.159Z",
+    "unsubscribeToken": "42460f42e64e28a3dacb61f94c0c6648692079a845566dfbab59d0bc5b6e3e1b",
+    "active": true
+  }
+]

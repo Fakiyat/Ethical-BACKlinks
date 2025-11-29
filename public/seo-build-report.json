@@ -1,0 +1,14 @@
+{
+  "buildDate": "2025-10-09T10:11:37.893Z",
+  "siteUrl": "https://www.ethicalbacklinks.com",
+  "checks": {
+    "sitemap": true,
+    "robotsTxt": true
+  },
+  "nextSteps": [
+    "Submit sitemap to Google Search Console",
+    "Submit sitemap to Bing Webmaster Tools",
+    "Verify structured data with Google Rich Results Test",
+    "Check Core Web Vitals with PageSpeed Insights"
+  ]
+}

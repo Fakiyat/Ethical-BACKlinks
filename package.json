@@ -1,0 +1,47 @@
+{
+  "name": "ethicalbacklinks",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && npm run postbuild",
+    "build:ci": "next build",
+    "postbuild": "next-sitemap && node scripts/seo-build.js",
+    "start": "next start",
+    "lint": "next lint",
+    "seo:validate": "node scripts/seo-build.js",
+    "seo:sitemap": "next-sitemap"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fontsource/ibm-plex-sans": "^5.1.1",
+    "@iconify/json": "^2.2.388",
+    "@iconify/react": "^5.2.1",
+    "@mui/icons-material": "^6.4.1",
+    "@mui/material": "^6.4.1",
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^1.2.0",
+    "framer-motion": "^12.23.24",
+    "fs": "^0.0.1-security",
+    "lucide-react": "^0.483.0",
+    "next": "^15.1.4",
+    "next-seo": "^6.8.0",
+    "next-sitemap": "^4.2.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-slick": "^0.30.3",
+    "recharts": "^2.15.0",
+    "slick-carousel": "^1.8.1",
+    "styled-components": "^6.1.14"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "autoprefixer": "^10.4.22",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17"
+  }
+}

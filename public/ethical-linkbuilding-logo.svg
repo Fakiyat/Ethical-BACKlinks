@@ -1,0 +1,19 @@
+<svg width="750" height="375" viewBox="0 0 750 375" xmlns="http://www.w3.org/2000/svg">
+  
+  <!-- Main heading: ETHICAL -->
+  <text x="375" y="165" 
+        font-family="system-ui, -apple-system, sans-serif" 
+        font-size="95" 
+        font-weight="700" 
+        text-anchor="middle" 
+        fill="white">ETHICAL</text>
+  
+  <!-- Subheading: LINKBUILDING -->
+  <text x="570" y="220" 
+        font-family="system-ui, -apple-system, sans-serif" 
+        font-size="38" 
+        font-weight="500" 
+        text-anchor="end" 
+        fill="white" 
+        letter-spacing="1px">LINKBUILDING</text>
+</svg> 

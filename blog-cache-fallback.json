@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "slug": "manual-link-building",
+      "title": { "rendered": "Manual Link Building: Is It Still Worth the Effort in SEO?" },
+      "content": { "rendered": "<p>Manual link building remains one of the most effective SEO strategies when done correctly. This comprehensive guide explores the current state of manual link building and provides actionable strategies for success.</p>" },
+      "date": "2025-01-01T00:00:00",
+      "_embedded": {
+        "author": [{ "name": "SEO Expert", "avatar_urls": { "96": "" } }],
+        "wp:term": [[{ "name": "Link Building" }], []],
+        "wp:featuredmedia": [{ "source_url": "/images/blog-fallback.jpg" }]
+      }
+    },
+    {
+      "id": 2, 
+      "slug": "ethical-link-building",
+      "title": { "rendered": "The Complete Guide to Ethical Link Building" },
+      "content": { "rendered": "<p>Ethical link building focuses on creating valuable content and building genuine relationships. Learn the principles and strategies that ensure long-term SEO success.</p>" },
+      "date": "2025-01-02T00:00:00",
+      "_embedded": {
+        "author": [{ "name": "SEO Expert", "avatar_urls": { "96": "" } }],
+        "wp:term": [[{ "name": "Link Building" }], []],
+        "wp:featuredmedia": [{ "source_url": "/images/blog-fallback.jpg" }]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "buying-backlinks", 
+      "title": { "rendered": "The Truth About Buying Backlinks: Risks and Alternatives" },
+      "content": { "rendered": "<p>Understanding the risks of buying backlinks and exploring safer alternatives for building high-quality link profiles that comply with Google's guidelines.</p>" },
+      "date": "2025-01-03T00:00:00",
+      "_embedded": {
+        "author": [{ "name": "SEO Expert", "avatar_urls": { "96": "" } }],
+        "wp:term": [[{ "name": "Link Building" }], []],
+        "wp:featuredmedia": [{ "source_url": "/images/blog-fallback.jpg" }]
+      }
+    }
+  ]
+}
